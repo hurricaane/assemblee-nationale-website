@@ -262,11 +262,35 @@
         "PIONANR5L17BTA0369",
         "PIONANR5L17TAP0369"
       ]
+    },
+    {
+      "uid": "L17-PROM-51095",
+      "code": "PROM",
+      "label": "Promulgation de la loi",
+      "date": null,
+      "bodyId": "PO717136",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235241PL",
+      "code": "PROM-PUB",
+      "label": "Promulgation d'une loi",
+      "date": "2026-11-27",
+      "bodyId": "PO717136",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
     }
   ],
   "voteUids": [
     "VTANR5L17V10080"
   ],
-  "promulgation": null,
+  "promulgation": {
+    "lawNumber": "2026-1097",
+    "date": "2026-11-27",
+    "legifranceUrl": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=MOMX2508280L"
+  },
   "constitutionalCouncil": null
 }
