@@ -314,6 +314,16 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD234899R38148",
+      "code": "AN2-COM-FOND-REUNION",
+      "label": "Réunion de commission",
+      "date": "2026-12-01",
+      "bodyId": "PO59046",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
       "uid": "L17-VD235173",
       "code": "AN2-COM-FOND-RAPPORT",
       "label": "Dépôt de rapport",
