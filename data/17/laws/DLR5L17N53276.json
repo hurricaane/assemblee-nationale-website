@@ -356,67 +356,34 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234819S53676",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235256DEC",
+      "code": "AN2-DEBATS-DEC",
+      "label": "Décision",
       "date": "2026-12-01",
       "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234819S53682",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-02",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234819S53688",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-02",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234819S53802",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234819S53808",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234819S53814",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
+      "outcome": "adoptée sans modification",
+      "voteUids": [
+        "VTANR5L17V10227"
+      ],
+      "textRefs": [
+        "PIONANR5L17BTA0382",
+        "PIONANR5L17TAP0382"
+      ]
     }
   ],
   "voteUids": [
+    "VTANR5L17V10216",
+    "VTANR5L17V10217",
+    "VTANR5L17V10218",
+    "VTANR5L17V10219",
+    "VTANR5L17V10220",
+    "VTANR5L17V10221",
+    "VTANR5L17V10222",
+    "VTANR5L17V10223",
+    "VTANR5L17V10224",
+    "VTANR5L17V10225",
+    "VTANR5L17V10226",
+    "VTANR5L17V10227",
     "VTANR5L17V5266"
   ],
   "promulgation": null,

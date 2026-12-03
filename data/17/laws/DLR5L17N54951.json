@@ -492,6 +492,18 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD235317",
+      "code": "ANNLEC-COM-FOND-RAPPORT",
+      "label": "Dépôt de rapport",
+      "date": "2026-12-02",
+      "bodyId": "PO420120",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "RAPPANR5L17B3556"
+      ]
+    },
+    {
       "uid": "L17-ANNLEC-DEBATS-54951",
       "code": "ANNLEC-DEBATS",
       "label": "Discussion en séance publique",
@@ -502,27 +514,7 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235222S53862",
-      "code": "ANNLEC-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-07",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD235222S53863",
-      "code": "ANNLEC-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-07",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD235222S53720",
+      "uid": "L17-VD235222S53892",
       "code": "ANNLEC-DEBATS-SEANCE",
       "label": "Discussion en séance publique",
       "date": "2026-12-08",
@@ -532,7 +524,7 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235222S53868",
+      "uid": "L17-VD235222S53893",
       "code": "ANNLEC-DEBATS-SEANCE",
       "label": "Discussion en séance publique",
       "date": "2026-12-08",

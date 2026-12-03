@@ -111,6 +111,18 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD235287",
+      "code": "AN1-COM-FOND-RAPPORT",
+      "label": "Dépôt de rapport",
+      "date": "2026-12-02",
+      "bodyId": "PO419865",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "RAPPANR5L17B3551"
+      ]
+    },
+    {
       "uid": "L17-AN1-DEBATS-55191",
       "code": "AN1-DEBATS",
       "label": "Discussion en séance publique",

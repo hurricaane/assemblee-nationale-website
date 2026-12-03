@@ -359,10 +359,20 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235223S53864",
+      "uid": "L17-VD235258S53895",
       "code": "CMP-DEBATS-AN-SEANCE",
       "label": "Discussion en séance publique",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235258S53897",
+      "code": "CMP-DEBATS-AN-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-09",
       "bodyId": "PO838901",
       "outcome": null,
       "voteUids": [],

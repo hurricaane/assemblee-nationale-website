@@ -1,0 +1,37 @@
+{
+  "uid": "DLR5L17N55337",
+  "legislature": 17,
+  "title": "Rapport sur la pétition n° 5174 du 18 février 2026 « Facturation électronique obligatoire, c’est non ! »",
+  "procedure": {
+    "code": "16",
+    "label": "Pétitions"
+  },
+  "kind": "other",
+  "acts": [
+    {
+      "uid": "L17-AN20-55337",
+      "code": "AN20",
+      "label": "Travaux",
+      "date": null,
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235290",
+      "code": "AN20-RAPPORT",
+      "label": "Dépôt de rapport",
+      "date": "2026-12-02",
+      "bodyId": "PO419610",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "RAPPANR5L17B3553"
+      ]
+    }
+  ],
+  "voteUids": [],
+  "promulgation": null,
+  "constitutionalCouncil": null
+}

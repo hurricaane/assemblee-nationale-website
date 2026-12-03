@@ -153,57 +153,106 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234820S53683",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235261DEC",
+      "code": "AN1-DEBATS-DEC",
+      "label": "Décision",
+      "date": "2026-12-01",
+      "bodyId": "PO838901",
+      "outcome": "adoptée",
+      "voteUids": [
+        "VTANR5L17V10258"
+      ],
+      "textRefs": [
+        "PIONANR5L17BTA0383",
+        "PIONANR5L17TAP0383"
+      ]
+    },
+    {
+      "uid": "L17-SN1-50645",
+      "code": "SN1",
+      "label": "1ère lecture (2ème assemblée saisie)",
+      "date": null,
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235313DIN",
+      "code": "SN1-DEPOT",
+      "label": "Dépôt d'une initiative en navette",
       "date": "2026-12-02",
-      "bodyId": "PO838901",
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "PIONSNR5S499B0215"
+      ]
+    },
+    {
+      "uid": "L17-SN1-COM-50645",
+      "code": "SN1-COM",
+      "label": "Travaux des commissions",
+      "date": null,
+      "bodyId": "PO78718",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     },
     {
-      "uid": "L17-VD234820S53689",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235314CF",
+      "code": "SN1-COM-FOND",
+      "label": "Travaux de la commission saisie au fond",
+      "date": null,
+      "bodyId": "PO516753",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235314CFS",
+      "code": "SN1-COM-FOND-SAISIE",
+      "label": "Renvoi en commission au fond",
       "date": "2026-12-02",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234820S53803",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234820S53809",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234820S53815",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
+      "bodyId": "PO516753",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     }
   ],
-  "voteUids": [],
+  "voteUids": [
+    "VTANR5L17V10228",
+    "VTANR5L17V10229",
+    "VTANR5L17V10230",
+    "VTANR5L17V10231",
+    "VTANR5L17V10232",
+    "VTANR5L17V10233",
+    "VTANR5L17V10234",
+    "VTANR5L17V10235",
+    "VTANR5L17V10236",
+    "VTANR5L17V10237",
+    "VTANR5L17V10238",
+    "VTANR5L17V10239",
+    "VTANR5L17V10240",
+    "VTANR5L17V10241",
+    "VTANR5L17V10242",
+    "VTANR5L17V10243",
+    "VTANR5L17V10244",
+    "VTANR5L17V10245",
+    "VTANR5L17V10246",
+    "VTANR5L17V10247",
+    "VTANR5L17V10248",
+    "VTANR5L17V10249",
+    "VTANR5L17V10250",
+    "VTANR5L17V10251",
+    "VTANR5L17V10252",
+    "VTANR5L17V10253",
+    "VTANR5L17V10254",
+    "VTANR5L17V10255",
+    "VTANR5L17V10256",
+    "VTANR5L17V10257",
+    "VTANR5L17V10258"
+  ],
   "promulgation": null,
   "constitutionalCouncil": null
 }

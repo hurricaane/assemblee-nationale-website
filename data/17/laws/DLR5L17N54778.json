@@ -187,16 +187,6 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235052R38109",
-      "code": "AN1-COM-FOND-REUNION",
-      "label": "Réunion de commission",
-      "date": "2026-12-01",
-      "bodyId": "PO419865",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
       "uid": "L17-VD235052R38097",
       "code": "AN1-COM-FOND-REUNION",
       "label": "Réunion de commission",
@@ -205,6 +195,18 @@
       "outcome": null,
       "voteUids": [],
       "textRefs": []
+    },
+    {
+      "uid": "L17-VD235255",
+      "code": "AN1-COM-FOND-RAPPORT",
+      "label": "Dépôt de rapport",
+      "date": "2026-12-01",
+      "bodyId": "PO419865",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "RAPPANR5L17B3540"
+      ]
     },
     {
       "uid": "L17-AN1-DEBATS-54778",
