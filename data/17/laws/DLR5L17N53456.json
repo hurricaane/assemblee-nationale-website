@@ -187,6 +187,16 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD230489R38160",
+      "code": "AN1-COM-FOND-REUNION",
+      "label": "Réunion de commission",
+      "date": "2026-12-07",
+      "bodyId": "PO59051",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
       "uid": "L17-VD230770",
       "code": "AN1-COM-FOND-RAPPORT",
       "label": "Dépôt de rapport",

@@ -410,28 +410,76 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234793S53644",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235340DEC",
+      "code": "AN2-DEBATS-DEC",
+      "label": "Décision",
       "date": "2026-12-03",
       "bodyId": "PO838901",
+      "outcome": "adoptée",
+      "voteUids": [
+        "VTANR5L17V10288"
+      ],
+      "textRefs": [
+        "PIONANR5L17BTA0388",
+        "PIONANR5L17TAP0388"
+      ]
+    },
+    {
+      "uid": "L17-SN2-47217",
+      "code": "SN2",
+      "label": "deuxième lecture",
+      "date": null,
+      "bodyId": "PO78718",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     },
     {
-      "uid": "L17-VD234793S53645",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235355DIN",
+      "code": "SN2-DEPOT",
+      "label": "Dépôt d'une initiative en navette",
       "date": "2026-12-03",
-      "bodyId": "PO838901",
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "PIONSNR5S499B0235"
+      ]
+    },
+    {
+      "uid": "L17-SN2-COM-47217",
+      "code": "SN2-COM",
+      "label": "Travaux des commissions",
+      "date": null,
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235356CF",
+      "code": "SN2-COM-FOND",
+      "label": "Travaux de la commission saisie au fond",
+      "date": null,
+      "bodyId": "PO211494",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235356CFS",
+      "code": "SN2-COM-FOND-SAISIE",
+      "label": "Renvoi en commission au fond",
+      "date": "2026-12-03",
+      "bodyId": "PO211494",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     }
   ],
   "voteUids": [
-    "VTANR5L16V1402"
+    "VTANR5L16V1402",
+    "VTANR5L17V10288"
   ],
   "promulgation": null,
   "constitutionalCouncil": null

@@ -234,21 +234,21 @@
       ]
     },
     {
-      "uid": "L17-AN2-54445",
-      "code": "AN2",
-      "label": "deuxième lecture",
+      "uid": "L17-CMP-54445",
+      "code": "CMP",
+      "label": "Commission Mixte Paritaire",
       "date": null,
-      "bodyId": "PO838901",
+      "bodyId": "PO889793",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     },
     {
       "uid": "L17-VD235056DIN",
-      "code": "AN2-DEPOT",
-      "label": "Dépôt d'une initiative en navette",
+      "code": "CMP-DEPOT",
+      "label": "Dépôt d'un projet de loi",
       "date": "2026-11-19",
-      "bodyId": "PO838901",
+      "bodyId": "PO889793",
       "outcome": null,
       "voteUids": [],
       "textRefs": [
@@ -256,31 +256,21 @@
       ]
     },
     {
-      "uid": "L17-AN2-COM-54445",
-      "code": "AN2-COM",
-      "label": "Travaux des commissions",
-      "date": null,
-      "bodyId": "PO838901",
+      "uid": "L17-VD235330CMPS",
+      "code": "CMP-SAISIE",
+      "label": "Convocation d'une CMP",
+      "date": "2026-12-03",
+      "bodyId": "PO889793",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     },
     {
-      "uid": "L17-VD235057CF",
-      "code": "AN2-COM-FOND",
-      "label": "Travaux de la commission saisie au fond",
+      "uid": "L17-VD235330COM",
+      "code": "CMP-COM",
+      "label": "Commission Mixte Paritaire",
       "date": null,
-      "bodyId": "PO420120",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD235057CFS",
-      "code": "AN2-COM-FOND-SAISIE",
-      "label": "Renvoi en commission au fond",
-      "date": "2026-11-19",
-      "bodyId": "PO420120",
+      "bodyId": "PO889793",
       "outcome": null,
       "voteUids": [],
       "textRefs": []

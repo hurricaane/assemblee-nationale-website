@@ -71,6 +71,16 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD235328R38154",
+      "code": "AN1-COM-FOND-REUNION",
+      "label": "Réunion de commission",
+      "date": "2026-12-15",
+      "bodyId": "PO419604",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
       "uid": "L17-AN1-DEBATS-55305",
       "code": "AN1-DEBATS",
       "label": "Discussion en séance publique",
