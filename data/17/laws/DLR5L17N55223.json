@@ -394,6 +394,26 @@
       "outcome": "Accord",
       "voteUids": [],
       "textRefs": []
+    },
+    {
+      "uid": "L17-PROM-55223",
+      "code": "PROM",
+      "label": "Promulgation de la loi",
+      "date": null,
+      "bodyId": "PO717136",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235367PL",
+      "code": "PROM-PUB",
+      "label": "Promulgation d'une loi",
+      "date": "2026-12-03",
+      "bodyId": "PO717136",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
     }
   ],
   "voteUids": [
@@ -490,6 +510,10 @@
     "VTANR5L17V9894",
     "VTANR5L17V9895"
   ],
-  "promulgation": null,
+  "promulgation": {
+    "lawNumber": "2026-1112",
+    "date": "2026-12-03",
+    "legifranceUrl": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=CPPX2626636L"
+  },
   "constitutionalCouncil": null
 }

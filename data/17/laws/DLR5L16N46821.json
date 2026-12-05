@@ -281,27 +281,74 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234823S53812",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235366DEC",
+      "code": "AN1-DEBATS-DEC",
+      "label": "Décision",
       "date": "2026-12-04",
       "bodyId": "PO838901",
+      "outcome": "modifiée",
+      "voteUids": [],
+      "textRefs": [
+        "PIONANR5L17BTA0390",
+        "PIONANR5L17TAP0390"
+      ]
+    },
+    {
+      "uid": "L17-SN2-46821",
+      "code": "SN2",
+      "label": "deuxième lecture",
+      "date": null,
+      "bodyId": "PO78718",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     },
     {
-      "uid": "L17-VD234823S53818",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235377DIN",
+      "code": "SN2-DEPOT",
+      "label": "Dépôt d'une initiative en navette",
       "date": "2026-12-04",
-      "bodyId": "PO838901",
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "PIONSNR5S499B0240"
+      ]
+    },
+    {
+      "uid": "L17-SN2-COM-46821",
+      "code": "SN2-COM",
+      "label": "Travaux des commissions",
+      "date": null,
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235378CF",
+      "code": "SN2-COM-FOND",
+      "label": "Travaux de la commission saisie au fond",
+      "date": null,
+      "bodyId": "PO211490",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235378CFS",
+      "code": "SN2-COM-FOND-SAISIE",
+      "label": "Renvoi en commission au fond",
+      "date": "2026-12-04",
+      "bodyId": "PO211490",
       "outcome": null,
       "voteUids": [],
       "textRefs": []
     }
   ],
-  "voteUids": [],
+  "voteUids": [
+    "VTANR5L17V10349"
+  ],
   "promulgation": null,
   "constitutionalCouncil": null
 }

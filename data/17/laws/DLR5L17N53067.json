@@ -338,27 +338,33 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234824S53813",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235369DEC",
+      "code": "AN2-DEBATS-DEC",
+      "label": "Décision",
       "date": "2026-12-04",
       "bodyId": "PO838901",
-      "outcome": null,
+      "outcome": "adoptée sans modification",
       "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD234824S53819",
-      "code": "AN2-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-04",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
+      "textRefs": [
+        "PIONANR5L17BTA0391",
+        "PIONANR5L17TAP0391"
+      ]
     }
   ],
   "voteUids": [
+    "VTANR5L17V10350",
+    "VTANR5L17V10351",
+    "VTANR5L17V10352",
+    "VTANR5L17V10353",
+    "VTANR5L17V10354",
+    "VTANR5L17V10355",
+    "VTANR5L17V10356",
+    "VTANR5L17V10357",
+    "VTANR5L17V10358",
+    "VTANR5L17V10359",
+    "VTANR5L17V10360",
+    "VTANR5L17V10361",
+    "VTANR5L17V10362",
     "VTANR5L17V6062",
     "VTANR5L17V6063",
     "VTANR5L17V6064",
