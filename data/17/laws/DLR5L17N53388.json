@@ -241,10 +241,20 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235091S53796",
+      "uid": "L17-VD235091S53963",
       "code": "AN1-DEBATS-SEANCE",
       "label": "Discussion en séance publique",
-      "date": "2026-12-16",
+      "date": "2026-12-14",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235091S53919",
+      "code": "AN1-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-14",
       "bodyId": "PO838901",
       "outcome": null,
       "voteUids": [],

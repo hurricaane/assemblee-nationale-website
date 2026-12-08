@@ -31,6 +31,40 @@
       ]
     },
     {
+      "uid": "L17-VD235288ETI",
+      "code": "AN1-ETI",
+      "label": "Etude d'impact",
+      "date": "2026-12-02",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "ETDIANR5L17B3552"
+      ]
+    },
+    {
+      "uid": "L17-VD235288ACIN",
+      "code": "AN1-ACIN",
+      "label": "Accord international",
+      "date": "2026-12-02",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "ACINANR5L17B3552"
+      ]
+    },
+    {
+      "uid": "L17-VD235293",
+      "code": "AN1-PROCACC",
+      "label": "Le gouvernement déclare l'urgence / engage la procédure accélérée",
+      "date": "2026-12-02",
+      "bodyId": "PO873634",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
       "uid": "L17-AN1-COM-55336",
       "code": "AN1-COM",
       "label": "Travaux des commissions",
