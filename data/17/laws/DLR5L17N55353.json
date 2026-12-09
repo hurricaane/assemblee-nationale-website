@@ -1,0 +1,81 @@
+{
+  "uid": "DLR5L17N55353",
+  "legislature": 17,
+  "title": "Engagement de la responsabilité du Gouvernement sur le vote, en nouvelle lecture, de la première partie du projet de loi de financement de la sécurité sociale pour 2027 de M. le Premier ministre",
+  "procedure": {
+    "code": "13",
+    "label": "Engagement de la responsabilité gouvernementale"
+  },
+  "kind": "other",
+  "acts": [
+    {
+      "uid": "L17-AN21-55353",
+      "code": "AN21",
+      "label": "Débat",
+      "date": null,
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235407",
+      "code": "AN21-DGVT",
+      "label": "Dépôt d'une déclaration du gouvernement",
+      "date": "2026-12-08",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "DECLANR5L17B3488-N0"
+      ]
+    },
+    {
+      "uid": "L17-VD235409",
+      "code": "AN21-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-08",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3488-N25"
+      ]
+    },
+    {
+      "uid": "L17-VD235489",
+      "code": "AN21-MOTION-VOTE",
+      "label": "Décision sur une motion de censure",
+      "date": "2026-12-08",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235491",
+      "code": "AN21-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-08",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3488-N26"
+      ]
+    },
+    {
+      "uid": "L17-VD235494",
+      "code": "AN21-MOTION-VOTE",
+      "label": "Décision sur une motion de censure",
+      "date": "2026-12-08",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    }
+  ],
+  "voteUids": [],
+  "promulgation": null,
+  "constitutionalCouncil": null
+}

@@ -378,7 +378,9 @@
       "date": "2026-12-07",
       "bodyId": "PO838901",
       "outcome": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
-      "voteUids": [],
+      "voteUids": [
+        "VTANR5L17V10363"
+      ],
       "textRefs": [
         "PIONANR5L17BTA0392",
         "PIONANR5L17TAP0392"

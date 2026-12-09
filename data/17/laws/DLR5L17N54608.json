@@ -532,6 +532,18 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD235495",
+      "code": "ANNLEC-COM-FOND-RAPPORT",
+      "label": "Dépôt de rapport",
+      "date": "2026-12-09",
+      "bodyId": "PO419610",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "RAPPANR5L17B3604"
+      ]
+    },
+    {
       "uid": "L17-ANNLEC-DEBATS-54608",
       "code": "ANNLEC-DEBATS",
       "label": "Discussion en séance publique",
