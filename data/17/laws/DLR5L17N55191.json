@@ -133,16 +133,6 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234919S53733",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-10",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
       "uid": "L17-VD234919S53742",
       "code": "AN1-DEBATS-SEANCE",
       "label": "Discussion en séance publique",
@@ -153,14 +143,16 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD234919S53751",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235568",
+      "code": "AN1-RTRINI",
+      "label": "Retrait d'une initiative",
       "date": "2026-12-10",
       "bodyId": "PO838901",
       "outcome": null,
       "voteUids": [],
-      "textRefs": []
+      "textRefs": [
+        "PIONANR5L17B3419"
+      ]
     }
   ],
   "voteUids": [],

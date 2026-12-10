@@ -43,16 +43,6 @@
       ]
     },
     {
-      "uid": "L17-VD235489",
-      "code": "AN21-MOTION-VOTE",
-      "label": "Décision sur une motion de censure",
-      "date": "2026-12-08",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
       "uid": "L17-VD235491",
       "code": "AN21-MOTION",
       "label": "Motion de censure",
@@ -65,10 +55,20 @@
       ]
     },
     {
-      "uid": "L17-VD235494",
-      "code": "AN21-MOTION-VOTE",
-      "label": "Décision sur une motion de censure",
-      "date": "2026-12-08",
+      "uid": "L17-AN21-DEBATS-55353",
+      "code": "AN21-DEBATS",
+      "label": "Discussion en séance publique",
+      "date": null,
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235517S53979",
+      "code": "AN21-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-11",
       "bodyId": "PO838901",
       "outcome": null,
       "voteUids": [],

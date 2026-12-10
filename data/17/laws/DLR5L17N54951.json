@@ -486,16 +486,6 @@
       ]
     },
     {
-      "uid": "L17-VD235489",
-      "code": "ANNLEC-MOTION-VOTE",
-      "label": "Décision sur une motion de censure",
-      "date": "2026-12-08",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
       "uid": "L17-VD235491",
       "code": "ANNLEC-MOTION",
       "label": "Motion de censure",
@@ -506,16 +496,6 @@
       "textRefs": [
         "MIONANR5L17B3488-N26"
       ]
-    },
-    {
-      "uid": "L17-VD235494",
-      "code": "ANNLEC-MOTION-VOTE",
-      "label": "Décision sur une motion de censure",
-      "date": "2026-12-08",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
     },
     {
       "uid": "L17-ANNLEC-COM-54951",
@@ -591,6 +571,66 @@
     },
     {
       "uid": "L17-VD235222S53873",
+      "code": "ANNLEC-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235222S53971",
+      "code": "ANNLEC-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235222S53972",
+      "code": "ANNLEC-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235222S53988",
+      "code": "ANNLEC-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-14",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235222S53973",
+      "code": "ANNLEC-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-14",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235222S53975",
+      "code": "ANNLEC-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-14",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235517S53979",
       "code": "ANNLEC-DEBATS-SEANCE",
       "label": "Discussion en séance publique",
       "date": "2026-12-11",

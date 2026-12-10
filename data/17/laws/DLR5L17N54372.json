@@ -446,14 +446,19 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235381S53896",
-      "code": "CMP-DEBATS-AN-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235505DEC",
+      "code": "CMP-DEBATS-AN-DEC",
+      "label": "Décision",
       "date": "2026-12-09",
       "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
+      "outcome": "adopté, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+      "voteUids": [
+        "VTANR5L17V10382"
+      ],
+      "textRefs": [
+        "PRJLANR5L17BTA0394",
+        "PRJLANR5L17TAP0394"
+      ]
     },
     {
       "uid": "L17-VD234759DEC",
@@ -467,6 +472,7 @@
     }
   ],
   "voteUids": [
+    "VTANR5L17V10382",
     "VTANR5L17V8281",
     "VTANR5L17V8282",
     "VTANR5L17V8283",

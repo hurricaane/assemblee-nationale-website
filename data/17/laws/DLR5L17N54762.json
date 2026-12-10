@@ -231,14 +231,16 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235224S53966",
-      "code": "AN1-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235537DEC",
+      "code": "AN1-DEBATS-DEC",
+      "label": "Décision",
       "date": "2026-12-09",
       "bodyId": "PO838901",
-      "outcome": null,
+      "outcome": "adopté sans modification",
       "voteUids": [],
-      "textRefs": []
+      "textRefs": [
+        "PRJLANR5L17BTA0398"
+      ]
     }
   ],
   "voteUids": [],

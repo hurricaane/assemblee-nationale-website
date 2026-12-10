@@ -349,6 +349,38 @@
       ]
     },
     {
+      "uid": "L17-CMP-DEBATS-SN-53279",
+      "code": "CMP-DEBATS-SN",
+      "label": "Discussion en séance publique",
+      "date": null,
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235528S53987",
+      "code": "CMP-DEBATS-SN-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-09",
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235529DEC",
+      "code": "CMP-DEBATS-SN-DEC",
+      "label": "Décision",
+      "date": "2026-12-09",
+      "bodyId": "PO78718",
+      "outcome": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+      "voteUids": [],
+      "textRefs": [
+        "PIONSNR5S499BTA0395"
+      ]
+    },
+    {
       "uid": "L17-CMP-DEBATS-AN-53279",
       "code": "CMP-DEBATS-AN",
       "label": "Discussion en séance publique",
@@ -369,14 +401,19 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235258S53897",
-      "code": "CMP-DEBATS-AN-SEANCE",
-      "label": "Discussion en séance publique",
+      "uid": "L17-VD235510DEC",
+      "code": "CMP-DEBATS-AN-DEC",
+      "label": "Décision",
       "date": "2026-12-09",
       "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
+      "outcome": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution",
+      "voteUids": [
+        "VTANR5L17V10383"
+      ],
+      "textRefs": [
+        "PIONANR5L17BTA0395",
+        "PIONANR5L17TAP0395"
+      ]
     },
     {
       "uid": "L17-VD234751DEC",
@@ -390,6 +427,7 @@
     }
   ],
   "voteUids": [
+    "VTANR5L17V10383",
     "VTANR5L17V5243"
   ],
   "promulgation": null,

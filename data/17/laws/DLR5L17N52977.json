@@ -445,6 +445,90 @@
       "textRefs": [
         "RAPPSNR5S499B0216"
       ]
+    },
+    {
+      "uid": "L17-SN2-DEBATS-52977",
+      "code": "SN2-DEBATS",
+      "label": "Discussion en séance publique",
+      "date": null,
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235552S53991",
+      "code": "SN2-DEBATS-SEANCE",
+      "label": "Discussion en séance publique",
+      "date": "2026-12-10",
+      "bodyId": "PO78718",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235553DEC",
+      "code": "SN2-DEBATS-DEC",
+      "label": "Décision",
+      "date": "2026-12-10",
+      "bodyId": "PO78718",
+      "outcome": "rejetée",
+      "voteUids": [],
+      "textRefs": [
+        "PIONSNR5S499BTA0042"
+      ]
+    },
+    {
+      "uid": "L17-AN3-52977",
+      "code": "AN3",
+      "label": "troisième lecture",
+      "date": null,
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235564DIN",
+      "code": "AN3-DEPOT",
+      "label": "Dépôt d'une initiative en navette",
+      "date": "2026-12-10",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "PIONANR5L17B3613"
+      ]
+    },
+    {
+      "uid": "L17-AN3-COM-52977",
+      "code": "AN3-COM",
+      "label": "Travaux des commissions",
+      "date": null,
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235565CF",
+      "code": "AN3-COM-FOND",
+      "label": "Travaux de la commission saisie au fond",
+      "date": null,
+      "bodyId": "PO59048",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235565CFS",
+      "code": "AN3-COM-FOND-SAISIE",
+      "label": "Renvoi en commission au fond",
+      "date": "2026-12-10",
+      "bodyId": "PO59048",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
     }
   ],
   "voteUids": [
