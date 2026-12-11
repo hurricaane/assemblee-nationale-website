@@ -532,6 +532,16 @@
       "textRefs": []
     },
     {
+      "uid": "L17-VD235578R38212",
+      "code": "ANNLEC-COM-FOND-REUNION",
+      "label": "Réunion de commission",
+      "date": "2026-12-15",
+      "bodyId": "PO419610",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
       "uid": "L17-VD235495",
       "code": "ANNLEC-COM-FOND-RAPPORT",
       "label": "Dépôt de rapport",

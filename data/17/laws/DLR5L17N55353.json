@@ -75,7 +75,10 @@
       "textRefs": []
     }
   ],
-  "voteUids": [],
+  "voteUids": [
+    "VTANR5L17V10419",
+    "VTANR5L17V10420"
+  ],
   "promulgation": null,
   "constitutionalCouncil": null
 }

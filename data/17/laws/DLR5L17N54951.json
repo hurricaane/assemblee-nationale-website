@@ -498,6 +498,30 @@
       ]
     },
     {
+      "uid": "L17-VD235583",
+      "code": "ANNLEC-DGVT",
+      "label": "Dépôt d'une déclaration du gouvernement",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "DECLANR5L17B3488-N1"
+      ]
+    },
+    {
+      "uid": "L17-VD235585",
+      "code": "ANNLEC-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3488-N27"
+      ]
+    },
+    {
       "uid": "L17-ANNLEC-COM-54951",
       "code": "ANNLEC-COM",
       "label": "Travaux des commissions",

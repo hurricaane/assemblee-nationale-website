@@ -121,9 +121,41 @@
       "outcome": null,
       "voteUids": [],
       "textRefs": []
+    },
+    {
+      "uid": "L17-VD235580DEC",
+      "code": "AN1-DEBATS-DEC",
+      "label": "Décision",
+      "date": "2026-12-10",
+      "bodyId": "PO838901",
+      "outcome": "adoptée",
+      "voteUids": [
+        "VTANR5L17V10417"
+      ],
+      "textRefs": [
+        "PIONANR5L17BTA0403",
+        "PIONANR5L17TAP0403"
+      ]
     }
   ],
-  "voteUids": [],
+  "voteUids": [
+    "VTANR5L17V10402",
+    "VTANR5L17V10403",
+    "VTANR5L17V10404",
+    "VTANR5L17V10405",
+    "VTANR5L17V10406",
+    "VTANR5L17V10407",
+    "VTANR5L17V10408",
+    "VTANR5L17V10409",
+    "VTANR5L17V10410",
+    "VTANR5L17V10411",
+    "VTANR5L17V10412",
+    "VTANR5L17V10413",
+    "VTANR5L17V10414",
+    "VTANR5L17V10415",
+    "VTANR5L17V10416",
+    "VTANR5L17V10417"
+  ],
   "promulgation": null,
   "constitutionalCouncil": null
 }
