@@ -1653,6 +1653,42 @@
       ]
     },
     {
+      "uid": "L17-VD235590",
+      "code": "ANNLEC-DGVT",
+      "label": "Dépôt d'une déclaration du gouvernement",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "DECLANR5L17B3609-N0"
+      ]
+    },
+    {
+      "uid": "L17-VD235593",
+      "code": "ANNLEC-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3609-N28"
+      ]
+    },
+    {
+      "uid": "L17-VD235595",
+      "code": "ANNLEC-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3609-N30"
+      ]
+    },
+    {
       "uid": "L17-ANNLEC-COM-54629",
       "code": "ANNLEC-COM",
       "label": "Travaux des commissions",
@@ -1735,37 +1771,7 @@
       "textRefs": []
     },
     {
-      "uid": "L17-VD235544S53910",
-      "code": "ANNLEC-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-11",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
       "uid": "L17-VD235544S53989",
-      "code": "ANNLEC-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-14",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD235544S53974",
-      "code": "ANNLEC-DEBATS-SEANCE",
-      "label": "Discussion en séance publique",
-      "date": "2026-12-14",
-      "bodyId": "PO838901",
-      "outcome": null,
-      "voteUids": [],
-      "textRefs": []
-    },
-    {
-      "uid": "L17-VD235544S53976",
       "code": "ANNLEC-DEBATS-SEANCE",
       "label": "Discussion en séance publique",
       "date": "2026-12-14",

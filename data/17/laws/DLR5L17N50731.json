@@ -406,6 +406,16 @@
       "textRefs": [
         "RAPPSNR5S499B0266"
       ]
+    },
+    {
+      "uid": "L17-VD235254DEC",
+      "code": "CMP-DEC",
+      "label": "Décision de la CMP",
+      "date": "2026-12-11",
+      "bodyId": "PO889180",
+      "outcome": "Accord",
+      "voteUids": [],
+      "textRefs": []
     }
   ],
   "voteUids": [

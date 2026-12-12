@@ -1,0 +1,61 @@
+{
+  "uid": "DLR5L17N55398",
+  "legislature": 17,
+  "title": "Engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027",
+  "procedure": {
+    "code": "13",
+    "label": "Engagement de la responsabilité gouvernementale"
+  },
+  "kind": "other",
+  "acts": [
+    {
+      "uid": "L17-AN21-55398",
+      "code": "AN21",
+      "label": "Débat",
+      "date": null,
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": []
+    },
+    {
+      "uid": "L17-VD235590",
+      "code": "AN21-DGVT",
+      "label": "Dépôt d'une déclaration du gouvernement",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "DECLANR5L17B3609-N0"
+      ]
+    },
+    {
+      "uid": "L17-VD235593",
+      "code": "AN21-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3609-N28"
+      ]
+    },
+    {
+      "uid": "L17-VD235595",
+      "code": "AN21-MOTION",
+      "label": "Motion de censure",
+      "date": "2026-12-11",
+      "bodyId": "PO838901",
+      "outcome": null,
+      "voteUids": [],
+      "textRefs": [
+        "MIONANR5L17B3609-N30"
+      ]
+    }
+  ],
+  "voteUids": [],
+  "promulgation": null,
+  "constitutionalCouncil": null
+}
