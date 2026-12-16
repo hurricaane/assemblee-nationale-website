@@ -55,7 +55,10 @@
       ]
     }
   ],
-  "voteUids": [],
+  "voteUids": [
+    "VTANR5L17V10423",
+    "VTANR5L17V10424"
+  ],
   "promulgation": null,
   "constitutionalCouncil": null
 }

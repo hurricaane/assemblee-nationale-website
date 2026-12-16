@@ -1,12 +1,12 @@
 {
   "legislature": 17,
-  "updatedAt": "2026-12-14T21:21:27.290Z",
+  "updatedAt": "2026-12-16T00:36:23.852Z",
   "counts": {
-    "votes": 10422,
+    "votes": 10429,
     "laws": 3535,
-    "linkedVotes": 4792,
-    "finalVotes": 255,
-    "linkedFinalVotes": 255
+    "linkedVotes": 4799,
+    "finalVotes": 259,
+    "linkedFinalVotes": 259
   },
   "unresolvedGroupIds": []
 }
